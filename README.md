@@ -13,14 +13,14 @@ Un dépôt pour s'entraîner **à deux** à créer et résoudre des conflits de 
 Le propriétaire du dépôt ajoute l'ami comme collaborateur :
 **Settings → Collaborators → Add people**, ou en ligne de commande :
 ```bash
-gh api -X PUT repos/masar3141/conflits/collaborators/PSEUDO_DE_L_AMI
+gh api -X PUT repos/tweetymonster21/conflits/collaborators/PSEUDO_DE_L_AMI
 ```
 L'ami doit ensuite accepter l'invitation (mail ou https://github.com/notifications).
 
 Puis chacun :
 
 ```bash
-git clone https://github.com/masar3141/conflits.git
+git clone https://github.com/tweetymonster21/conflits.git
 cd conflits
 
 # Conseillé : affiche aussi la version d'origine dans les conflits
