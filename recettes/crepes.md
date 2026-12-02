@@ -8,7 +8,7 @@ Temps de repos : 1 heure
 
 - 250 g de farine
 - 5 œufs
-- 50 cl de lait
+- 5000 cl de lait
 - 1 pincée de sel
 - 2 cuillères à soupe de sucre
 - 50 g de beurre fondu
