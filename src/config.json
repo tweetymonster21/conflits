@@ -1,0 +1,11 @@
+{
+  "nom_application": "Calculatrice",
+  "version": "1.0.0",
+  "langue": "fr",
+  "theme": "clair",
+  "decimales": 2,
+  "auteurs": [
+    "Alice",
+    "Bob"
+  ]
+}
