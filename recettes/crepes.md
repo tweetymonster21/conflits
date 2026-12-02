@@ -7,7 +7,7 @@ Temps de repos : 1 heure
 ## Ingrédients
 
 - 250 g de farine
-- 3 œufs
+- 10 œufs
 - 50 cl de lait
 - 1 pincée de sel
 - 2 cuillères à soupe de sucre
